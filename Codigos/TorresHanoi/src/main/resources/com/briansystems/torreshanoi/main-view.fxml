@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.briansystems.torreshanoi.controller.MainController"
+            prefWidth="400.0" prefHeight="350.0">
+
+    <children>
+        <Label layoutX="100" layoutY="20" text="Torres de Hanoi" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+        <TitledPane layoutX="60" layoutY="60" prefWidth="280" prefHeight="200" text="Ingrese número de discos">
+            <content>
+                <AnchorPane>
+                    <children>
+                        <Label layoutX="20" layoutY="20" text="Discos:"/>
+                        <TextField fx:id="txtDiscos" layoutX="100" layoutY="15" prefWidth="120"/>
+
+                        <Button fx:id="btnResultado" layoutX="100" layoutY="60" text="Resolver" onAction="#OnResultado"/>
+
+                        <TextArea fx:id="txtResultado" layoutX="20" layoutY="100" prefWidth="240" prefHeight="80" wrapText="true"/>
+                    </children>
+                </AnchorPane>
+            </content>
+        </TitledPane>
+    </children>
+</AnchorPane>
